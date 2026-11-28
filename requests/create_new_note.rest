@@ -4,5 +4,6 @@ Content-Type: application/json
 
 {
     "content": "HTML is easy",
-    "important": true
+    "important": true,
+    "userId": "6b0af6a4214a76717e22159a"
 }
