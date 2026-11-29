@@ -1,6 +1,7 @@
 
 POST http://localhost:3001/api/notes
 Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InJvb3QiLCJpZCI6IjZiMGFmNmE0MjE0YTc2NzE3ZTIyMTU5YSIsImlhdCI6MTc5NTk3ODAwMn0.0fvn1UuoT_-uAjgy6qwYfceyiu_gOnmXUXGlaEE06rg
 
 {
     "content": "HTML is easy",
